@@ -1,0 +1,12 @@
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langchain-community>=0.3.0
+duckduckgo-search>=6.0
+streamlit>=1.30
+python-dotenv>=1.0
+jupyter>=1.0
+ipykernel>=6.0
+
+# 선택사항: Tavily 검색 품질을 쓰고 싶을 때만 설치 + .env 에 TAVILY_API_KEY 추가
+# langchain-tavily>=0.1
